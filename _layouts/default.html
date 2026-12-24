@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<style>
+:root{color-scheme:light dark}
+body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:auto;padding:1.5rem}
+.card{border-left:3px solid #2a9d8f;padding-left:1rem;margin:1.5rem 0}
+table{border-collapse:collapse}td,th{border:1px solid #8886;padding:.3rem .7rem}
+</style>
+</head>
+<body>
+<nav><a href="{{ '/' | relative_url }}">{{ site.title }}</a></nav>
+<h1>{{ page.title }}</h1>
+{{ content }}
+</body>
+</html>

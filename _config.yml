@@ -1,0 +1,17 @@
+title: Ali H. Anjum
+collections:
+  projects:
+    output: true
+  updates:
+    output: true
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: updates
+    values:
+      layout: default
