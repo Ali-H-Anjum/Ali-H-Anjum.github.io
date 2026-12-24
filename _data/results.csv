@@ -1,1 +1,4 @@
 model,version,dataset,wer
+whisper-small.en,baseline,15 test sentences (capped),85.7
+whisper-small.en,"LoRA 35, 15 epochs",15 test sentences (capped),78.7
+whisper-small.en,"LoRA 35, 10 epochs",15 test sentences (capped),82.6
