@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dysarthric Speech Recognition | Ali H. Anjum</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <button class="star" type="button" aria-label="Switch color theme">★</button>
+    <p class="name">Ali H. Anjum</p>
+    <hr>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../index.html#projects">All projects</a>
+      <a href="../resume.pdf">Resume</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section>
+      <h1>Dysarthric Speech Recognition</h1>
+      <p>Adapting speech-to-text models for dysarthric speech, measured by Word Error Rate (WER). Lower is better.</p>
+
+      <h2>Results</h2>
+      <table>
+        <tr><th>Version</th><th>Test data</th><th>WER</th></tr>
+        <tr><td>Baseline</td><td>15 sentences (capped)</td><td>85.7%</td></tr>
+        <tr><td>LoRA 35, 15 epochs</td><td>15 sentences (capped)</td><td>78.7%</td></tr>
+        <tr><td>LoRA 35, 10 epochs</td><td>15 sentences (capped)</td><td>82.6%</td></tr>
+      </table>
+
+      <h2>What I did</h2>
+      <p>[Data, training setup and your decisions.]</p>
+      <h2>Where it fails</h2>
+      <p>[Examples of errors and what you'll try next.]</p>
+
+      <h2>Updates</h2>
+      <p><a href="../updates/2026-12-24-first-results.html">First results</a><br>
+      <a href="../updates/2026-12-23-kickoff.html">Project kickoff</a></p>
+    </section>
+  </main>
+</body>
+</html>
